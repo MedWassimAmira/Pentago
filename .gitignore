@@ -1,0 +1,6 @@
+build/
+pentago
+pentago_cli
+*.exe
+benchmark_pentago.csv
+screenshot*.png
