@@ -2,7 +2,7 @@
 
 Moteur d'intelligence artificielle et interface graphique pour le Pentago, en C11.
 
-**Med Wassim Amira & Mohamed Kallel**, encadrés par **Imen Ben Mansour**
+Fait par **Med Wassim Amira & Mohamed Kallel**, encadrés par **Imen Ben Mansour**
 
 ![Vision IA](captures/03_vision_ia.png)
 
